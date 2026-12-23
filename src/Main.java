@@ -12,7 +12,7 @@ public class Main {
     private static final Scanner SCANNER = new Scanner(System.in);
 
     public static void main(String[] args) {
-        Librarian librarian = new Librarian("LIB001", "Mr.Sabarisarvesh");
+        Librarian librarian = new Librarian("LIB001", "Mr.M.Sakthivel");
         Library library = new Library("LibraTrack College Library", librarian);
         library.loadSampleData();
 
